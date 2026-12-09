@@ -16,6 +16,9 @@ Pour aller plus loin avec un accompagnement : [liberumstudio.fr](https://liberum
 
 <table>
 <tr>
+<td colspan="2"><img src="assets/notes-reunion.png" alt="Notes Réunion"><br><b><a href="https://github.com/RomainLegeais444/notes-reunion">Notes Réunion</a></b> : une appli Mac native qui enregistre mes réunions et mes appels, les transcrit sur le Mac et en tire une synthèse avec Claude. Écrite entièrement avec Claude Code.</td>
+</tr>
+<tr>
 <td width="50%"><img src="assets/studio-visuels.png" alt="Studio visuels"><br><b>Studio visuels</b> : mes visuels sont des pages HTML que Claude écrit et que j'annote au clic. Plus de Canva.</td>
 <td width="50%"><img src="assets/carrousel.png" alt="Carrousel LinkedIn"><br><b>Carrousel LinkedIn</b> sorti du studio : 5 slides, charte respectée, corrigées élément par élément.</td>
 </tr>
@@ -30,5 +33,6 @@ Pour aller plus loin avec un accompagnement : [liberumstudio.fr](https://liberum
 | Dépôt | À quoi il sert |
 |---|---|
 | [claude-code-entrepreneur-fr](https://github.com/RomainLegeais444/claude-code-entrepreneur-fr) | Ma configuration Claude Code, adaptée à un indépendant qui ne code pas |
+| [notes-reunion](https://github.com/RomainLegeais444/notes-reunion) | Appli Mac : enregistrement, transcription locale et synthèse de réunions |
 
 **Domaines** : Claude Code, n8n, WordPress, Systeme.io, SEO et GEO (référencement par les moteurs IA), automatisation pour TPE.

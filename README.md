@@ -6,7 +6,7 @@ Je pilote mon entreprise avec Claude Code sans écrire de code moi-même : sites
 
 | Dépôt | À quoi il sert |
 |---|---|
-| [claude-code-entrepreneur-fr](https://github.com/RomainLegeais/claude-code-entrepreneur-fr) | Ma configuration Claude Code complète, adaptée à un indépendant qui ne code pas |
+| [claude-code-entrepreneur-fr](https://github.com/RomainLegeais444/claude-code-entrepreneur-fr) | Ma configuration Claude Code complète, adaptée à un indépendant qui ne code pas |
 
 **Domaines** : Claude Code, n8n, WordPress, Systeme.io, SEO et GEO (référencement par les moteurs IA), automatisation pour TPE.
 

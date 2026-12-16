@@ -4,7 +4,7 @@ L'IA, c'est mon métier. Je crée des outils et des applications avec Claude Cod
 
 ## Compétences
 
-<img src="assets/competences.png" alt="Créer : applis Mac SwiftUI, agents IA, sites WordPress, Systeme.io, logos et chartes. Configurer : Claude Code, Codex, n8n, bots Telegram, SEO et GEO. Transmettre : accompagnement, équipes autonomes, méthode par projet, formations IA." width="100%">
+<img src="assets/competences.png" alt="Créer : applis Mac SwiftUI, agents IA, app mobile, web app, logos et chartes. Configurer : Claude Code, Codex, n8n, bots Telegram, SEO et GEO. Transmettre : accompagnement, équipes autonomes, méthode par projet, formations IA." width="100%">
 
 ## Ce que je crée
 
@@ -15,7 +15,7 @@ L'IA, c'est mon métier. Je crée des outils et des applications avec Claude Cod
 </tr>
 <tr>
 <td width="50%"><img src="assets/notes-reunion.png" alt="Notes Réunion"><br><b><a href="https://github.com/RomainLegeais444/notes-reunion">Notes Réunion</a></b> : enregistre réunions et appels, transcrit sur le Mac et en tire une synthèse avec Claude.</td>
-<td width="50%"><img src="assets/studio-visuels.png" alt="Studio visuels"><br><b>Studio visuels</b> : des visuels en pages HTML écrites par l'IA et corrigées au clic, élément par élément.</td>
+<td width="50%"><img src="assets/liberum-design.png" alt="Liberum Design"><br><b>Liberum Design</b> : mon appli de création visuelle. Je décris le visuel, l'IA prépare plusieurs pistes, je choisis et je corrige au clic, élément par élément.</td>
 </tr>
 </table>
 

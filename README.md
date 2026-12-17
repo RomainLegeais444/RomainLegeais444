@@ -17,6 +17,10 @@ L'IA, c'est mon métier. Je crée des outils et des applications avec Claude Cod
 <td width="50%"><img src="assets/notes-reunion.png" alt="Notes Réunion"><br><b><a href="https://github.com/RomainLegeais444/notes-reunion">Notes Réunion</a></b> : enregistre réunions et appels, transcrit sur le Mac et en tire une synthèse avec Claude.</td>
 <td width="50%"><img src="assets/liberum-design.png" alt="Liberum Design"><br><b>Liberum Design</b> : mon appli de création visuelle. Je décris le visuel, l'IA prépare plusieurs pistes, je choisis et je corrige au clic, élément par élément.</td>
 </tr>
+<tr>
+<td width="50%"><img src="assets/all-converter.png" alt="All Converter"><br><b><a href="https://github.com/RomainLegeais444/all-converter">All Converter</a></b> : convertit et compresse presque tout sur Mac, vidéo, audio, image, PDF, documents, présentations, tableurs et archives, sans rien envoyer en ligne. Gratuit, open source.</td>
+<td width="50%"></td>
+</tr>
 </table>
 
 ## Formations en préparation
@@ -40,4 +44,5 @@ Pour en parler : [liberumstudio.fr](https://liberumstudio.fr).
 | [eclat](https://github.com/RomainLegeais444/eclat) | Nettoyage, espace disque et sécurité du Mac, avec IA locale |
 | [screen-pen](https://github.com/RomainLegeais444/screen-pen) | Annoter, capturer et filmer l'écran du Mac |
 | [notes-reunion](https://github.com/RomainLegeais444/notes-reunion) | Enregistrement, transcription locale et synthèse de réunions |
+| [all-converter](https://github.com/RomainLegeais444/all-converter) | Conversion et compression de fichiers sur Mac, hors ligne |
 | [claude-code-entrepreneur-fr](https://github.com/RomainLegeais444/claude-code-entrepreneur-fr) | Ma configuration Claude Code en français : mémoire par projet, règles, skills |

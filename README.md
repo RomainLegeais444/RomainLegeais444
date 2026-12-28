@@ -35,8 +35,6 @@ Des formations pour apprendre à travailler avec un agent IA : poser un dossier 
 2. **Configurer** : installer et régler les outils (Claude Code, Codex, n8n) sur vos vrais projets, avec vos règles.
 3. **Créer** : construire avec vous vos premiers outils, puis vous laisser la main.
 
-Pour en parler : [liberumstudio.fr](https://liberumstudio.fr).
-
 ## Dépôts publics
 
 | Dépôt | À quoi il sert |

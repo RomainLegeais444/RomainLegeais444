@@ -1,46 +1,25 @@
-<img src="assets/banniere.png" alt="L'IA, c'est mon métier : Romain Legeais, Liberum Studio. Maîtriser, configurer, créer." width="100%">
+<img src="assets/labo.gif" alt="Mon laboratoire : un cerveau lumineux commande une forge, des drones, un portique laser et des robots, pendant que je réfléchis en armure blanche et or." width="100%">
 
-L'IA, c'est mon métier. Je crée des outils et des applications avec Claude Code, et j'accompagne les entreprises pour qu'elles maîtrisent l'IA, la configurent à leur façon et créent avec elle, jusqu'à pouvoir avancer seules.
+# Bienvenue dans mon labo
 
-## Compétences
+Je suis Romain. Je construis des applis Mac et des agents IA **sans écrire de code** : je décris ce que je veux à Claude Code et à Codex, je teste, je corrige, je publie.
 
-<img src="assets/competences.png" alt="Créer : applis Mac SwiftUI, agents IA, app mobile, web app, logos et chartes. Configurer : Claude Code, Codex, n8n, bots Telegram, SEO et GEO. Transmettre : accompagnement, équipes autonomes, méthode par projet, formations IA." width="100%">
+## Les machines
 
-## Ce que je crée
+Chaque machine du labo a son outil. Ils sont gratuits et open source.
 
-<table>
-<tr>
-<td width="50%"><img src="assets/eclat.png" alt="Éclat"><br><b><a href="https://github.com/RomainLegeais444/eclat">Éclat</a></b> : nettoyeur, analyse d'espace et contrôle de sécurité pour Mac, avec un assistant IA qui tourne sur la machine. Gratuit, open source.</td>
-<td width="50%"><img src="assets/screen-pen.png" alt="Screen Pen"><br><b><a href="https://github.com/RomainLegeais444/screen-pen">Screen Pen</a></b> : dessiner, capturer et filmer par-dessus l'écran du Mac. Appli native, open source.</td>
-</tr>
-<tr>
-<td width="50%"><img src="assets/notes-reunion.png" alt="Notes Réunion"><br><b><a href="https://github.com/RomainLegeais444/notes-reunion">Notes Réunion</a></b> : enregistre réunions et appels, transcrit sur le Mac et en tire une synthèse avec Claude.</td>
-<td width="50%"><img src="assets/liberum-design.png" alt="Liberum Design"><br><b>Liberum Design</b> : mon appli de création visuelle. Je décris le visuel, l'IA prépare plusieurs pistes, je choisis et je corrige au clic, élément par élément.</td>
-</tr>
-<tr>
-<td width="50%"><img src="assets/all-converter.png" alt="All Converter"><br><b><a href="https://github.com/RomainLegeais444/all-converter">All Converter</a></b> : convertit et compresse presque tout sur Mac, vidéo, audio, image, PDF, documents, présentations, tableurs et archives, sans rien envoyer en ligne. Gratuit, open source.</td>
-<td width="50%"></td>
-</tr>
-</table>
+| Dans le labo | L'outil | Ce qu'il fait |
+|---|---|---|
+| L'anneau qui répare l'armure | **[Éclat](https://github.com/RomainLegeais444/eclat)** | Nettoie le Mac, montre ce qui prend de la place et contrôle la sécurité, avec une IA locale |
+| Le bras qui dessine sur la vitre | **[Screen Pen](https://github.com/RomainLegeais444/screen-pen)** | Dessine, capture et filme par-dessus l'écran |
+| L'androïde en montage | **[Meeting Note](https://github.com/RomainLegeais444/meeting-note)** | Enregistre les réunions, les transcrit sur le Mac, puis Claude ou Codex en fait la synthèse |
+| La forge | **[All Converter](https://github.com/RomainLegeais444/all-converter)** | Convertit et compresse presque tous les fichiers, hors ligne |
+| Le laser qui grave la clé | **[Secret Key](https://github.com/RomainLegeais444/secret-key)** | Range les clés API dans le Trousseau du Mac, avec Touch ID |
 
-## Formations en préparation
+## Comment je travaille
 
-<img src="assets/formation.png" alt="Formation : les bases de Codex" width="60%">
+1. Je décris l'outil qui me manque.
+2. L'IA le construit, je l'essaie sur mon propre Mac.
+3. Je corrige jusqu'à ce qu'il me serve vraiment, puis je le publie.
 
-Des formations pour apprendre à travailler avec un agent IA : poser un dossier par projet, écrire ses règles, garder une mémoire, utiliser les skills. La première porte sur les bases de Codex.
-
-## Accompagnement
-
-1. **Maîtriser** : comprendre ce que l'IA fait bien, ce qu'elle fait mal, et où elle fait gagner du temps dans votre métier.
-2. **Configurer** : installer et régler les outils (Claude Code, Codex, n8n) sur vos vrais projets, avec vos règles.
-3. **Créer** : construire avec vous vos premiers outils, puis vous laisser la main.
-
-## Dépôts publics
-
-| Dépôt | À quoi il sert |
-|---|---|
-| [eclat](https://github.com/RomainLegeais444/eclat) | Nettoyage, espace disque et sécurité du Mac, avec IA locale |
-| [screen-pen](https://github.com/RomainLegeais444/screen-pen) | Annoter, capturer et filmer l'écran du Mac |
-| [notes-reunion](https://github.com/RomainLegeais444/notes-reunion) | Enregistrement, transcription locale et synthèse de réunions |
-| [all-converter](https://github.com/RomainLegeais444/all-converter) | Conversion et compression de fichiers sur Mac, hors ligne |
-| [claude-code-entrepreneur-fr](https://github.com/RomainLegeais444/claude-code-entrepreneur-fr) | Ma configuration Claude Code en français : mémoire par projet, règles, skills |
+Une idée, un bug ? Ouvre une *issue* sur l'outil concerné, je la lis.

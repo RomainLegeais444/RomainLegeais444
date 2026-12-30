@@ -20,31 +20,107 @@
 
 <img src="assets/film-4-atelier.gif" width="100%" alt="Mon atelier, 3 h 33. JARVIS : Tu ne sais pas coder. Moi : Non. Mais j'ai passé dix ans à écouter les gens. JARVIS : Alors on peut commencer.">
 
-## Je les ai construites pour rester éveillé
+<img src="assets/enseigne-outils.gif" width="100%" alt="100 % open source, licence MIT.">
 
-Sers-toi, c'est cadeau : tout est gratuit et le code est ouvert. Clique sur une image, elle t'emmène à l'appli.
+<h3 align="center">Les outils du labo. Le code est à toi : lis-le, forke-le, améliore-le. 🛠️</h3>
 
-**Uniquement sur Mac.** Meeting Note et Secret Key sont compatibles avec **Claude Code et Codex**.
+📜 **Licence MIT.** Tu utilises, tu modifies, tu redistribues, même dans un projet commercial. Garde juste la mention de la licence.
 
-<a href="https://github.com/RomainLegeais444/eclat"><img src="assets/app-c-clean.jpg" width="100%" alt="C Clean, le bouclier : nettoie le Mac et contrôle sa sécurité."></a>
+🍴 **Fork, clone, pull request.** Tout le code source est là. Un bug, une idée ? Ouvre une issue.
 
-**[C Clean](https://github.com/RomainLegeais444/eclat)** : fait le ménage dans ton Mac, te montre ce qui prend toute la place et vérifie que la porte est bien fermée. Son IA reste chez toi.
+⚙️ **Du Swift natif, uniquement sur Mac.** Secret Key et Meeting Note sont compatibles avec **Claude Code et Codex**.
 
-<a href="https://github.com/RomainLegeais444/secret-key"><img src="assets/app-secret-key.jpg" width="100%" alt="Secret Key, le coffre : tes clés API derrière Touch ID."></a>
+<p align="center"><b>Un repo te sert ? Laisse-lui une ⭐, les autres le trouveront plus vite. 👇</b></p>
 
-**[Secret Key](https://github.com/RomainLegeais444/secret-key)** : tes clés API au chaud dans le Trousseau du Mac, et ton doigt pour les ouvrir. Fini le fichier texte qui traîne sur le bureau. *Compatible Claude Code et Codex.*
+<a href="https://github.com/RomainLegeais444/eclat"><img src="assets/app-c-clean.gif" width="100%" alt="C Clean, le bouclier : nettoie le Mac et contrôle sa sécurité."></a>
 
-<a href="https://github.com/RomainLegeais444/meeting-note"><img src="assets/app-meeting-note.jpg" width="100%" alt="Meeting Note, la mémoire : tes réunions, transcrites sur ton Mac."></a>
+<h3>🛡️ Ton Mac étouffe ? Fais-le respirer.</h3>
 
-**[Meeting Note](https://github.com/RomainLegeais444/meeting-note)** : écoute la réunion à ta place et la transcrit sur ton Mac. Ensuite, Claude ou Codex te dit qui a promis quoi. *Compatible Claude Code et Codex.*
+🧹 **Le grand ménage** : caches, gros fichiers, doublons et restes d'applis, tout remonte à la surface.
 
-<a href="https://github.com/RomainLegeais444/screen-pen"><img src="assets/app-screen-pen.jpg" width="100%" alt="Screen Pen, la main : dessine et filme par-dessus ton écran."></a>
+🔒 **Le tour de garde** : la sécurité de ton Mac passée au crible, avec une note sur 100.
 
-**[Screen Pen](https://github.com/RomainLegeais444/screen-pen)** : gribouille, capture et filme par-dessus ton écran. Parfait pour montrer au lieu d'expliquer trois fois.
+✋ **C'est toi qui décides** : rien ne part sans ton accord. Son IA te conseille, elle reste chez toi et n'efface jamais rien.
 
-<a href="https://github.com/RomainLegeais444/all-converter"><img src="assets/app-all-converter.jpg" width="100%" alt="All Converter, la forge : convertit presque tout, hors ligne."></a>
+`Swift` `MIT` `macOS 26+` `Apple Silicon`
 
-**[All Converter](https://github.com/RomainLegeais444/all-converter)** : tu lui donnes un fichier, il te le rend dans le format que tu veux, ou plus léger. Sans internet, et sans l'envoyer sur un site louche.
+```bash
+git clone https://github.com/RomainLegeais444/eclat.git
+```
+
+**[Code source](https://github.com/RomainLegeais444/eclat)** · **[Télécharger](https://github.com/RomainLegeais444/eclat/releases/latest)** · **[Issues](https://github.com/RomainLegeais444/eclat/issues)**
+
+<a href="https://github.com/RomainLegeais444/secret-key"><img src="assets/app-secret-key.gif" width="100%" alt="Secret Key, le coffre : tes clés API derrière Touch ID."></a>
+
+<h3>🔑 Tes clés API méritent mieux qu'un fichier texte.</h3>
+
+👆 **Ton doigt ouvre le coffre** : tes clés dorment dans le Trousseau du Mac, derrière Touch ID.
+
+⏱️ **Zéro trace** : une clé copiée disparaît du presse-papier après 30 secondes.
+
+🔌 **Aucune connexion** : pas de compte, pas de serveur, rien ne sort de ton Mac.
+
+`Swift` `MIT` `macOS 14+` `Apple Silicon et Intel` `Claude Code` `Codex`
+
+```bash
+git clone https://github.com/RomainLegeais444/secret-key.git
+```
+
+**[Code source](https://github.com/RomainLegeais444/secret-key)** · **[Télécharger](https://github.com/RomainLegeais444/secret-key/releases/latest)** · **[Issues](https://github.com/RomainLegeais444/secret-key/issues)**
+
+<a href="https://github.com/RomainLegeais444/meeting-note"><img src="assets/app-meeting-note.gif" width="100%" alt="Meeting Note, la mémoire : tes réunions, transcrites sur ton Mac."></a>
+
+<h3>🎙️ Écoute les gens. Elle prend les notes.</h3>
+
+🎧 **Elle enregistre tout** : ta voix et celle des autres, même en visio.
+
+📝 **L'audio reste chez toi** : la transcription se fait sur ton Mac, seul le texte part à l'IA.
+
+🤝 **Qui a promis quoi** : ton Claude ou ton Codex te rend les décisions, les actions et les questions en suspens.
+
+`Swift` `MIT` `macOS 26+` `Apple Silicon` `Claude Code` `Codex`
+
+```bash
+git clone https://github.com/RomainLegeais444/meeting-note.git
+```
+
+**[Code source](https://github.com/RomainLegeais444/meeting-note)** · **[Télécharger](https://github.com/RomainLegeais444/meeting-note/releases/latest)** · **[Issues](https://github.com/RomainLegeais444/meeting-note/issues)**
+
+<a href="https://github.com/RomainLegeais444/screen-pen"><img src="assets/app-screen-pen.gif" width="100%" alt="Screen Pen, la main : dessine et filme par-dessus ton écran."></a>
+
+<h3>✏️ Arrête d'expliquer. Montre.</h3>
+
+🎨 **Dessine sur tout** : flèches, cadres, texte, et un trait laser qui s'efface tout seul.
+
+🎬 **Filme en même temps** : ton écran, le son et ta voix, pendant que tu gribouilles.
+
+🔍 **Capte les regards** : loupe, spotlight et tableau blanc, à un raccourci de tes doigts.
+
+`Swift` `MIT` `macOS 15+` `Apple Silicon et Intel`
+
+```bash
+git clone https://github.com/RomainLegeais444/screen-pen.git
+```
+
+**[Code source](https://github.com/RomainLegeais444/screen-pen)** · **[Télécharger](https://github.com/RomainLegeais444/screen-pen/releases/latest)** · **[Issues](https://github.com/RomainLegeais444/screen-pen/issues)**
+
+<a href="https://github.com/RomainLegeais444/all-converter"><img src="assets/app-all-converter.gif" width="100%" alt="All Converter, la forge : convertit presque tout, hors ligne."></a>
+
+<h3>🔥 Donne-lui un fichier. Elle le reforge.</h3>
+
+⚒️ **Presque tout y passe** : vidéo, son, image, PDF, document, tableur, archive.
+
+🪶 **Plus léger** : tu choisis le poids de ta vidéo, elle s'en approche au plus près.
+
+✈️ **Sans internet** : rien n'est envoyé sur un site louche, et ton original reste intact.
+
+`Swift` `MIT` `macOS 14+` `Apple Silicon`
+
+```bash
+git clone https://github.com/RomainLegeais444/all-converter.git
+```
+
+**[Code source](https://github.com/RomainLegeais444/all-converter)** · **[Télécharger](https://github.com/RomainLegeais444/all-converter/releases/latest)** · **[Issues](https://github.com/RomainLegeais444/all-converter/issues)**
 
 ## Mais il restait quelqu'un à réveiller
 

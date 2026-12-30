@@ -32,7 +32,7 @@
 
 <p align="center"><b>Un repo te sert ? Laisse-lui une ⭐, les autres le trouveront plus vite. 👇</b></p>
 
-<a href="https://github.com/RomainLegeais444/eclat"><img src="assets/duo-c-clean.gif" width="100%" alt="C Clean, le bouclier : nettoie le Mac et contrôle sa sécurité."></a>
+<a href="https://github.com/RomainLegeais444/c-clean"><img src="assets/duo-c-clean.gif" width="100%" alt="C Clean, le bouclier : nettoie le Mac et contrôle sa sécurité."></a>
 
 <h3>🛡️ Ton Mac étouffe ? Fais-le respirer.</h3>
 
@@ -45,10 +45,10 @@
 `Swift` `MIT` `macOS 26+` `Apple Silicon`
 
 ```bash
-git clone https://github.com/RomainLegeais444/eclat.git
+git clone https://github.com/RomainLegeais444/c-clean.git
 ```
 
-**[Code source](https://github.com/RomainLegeais444/eclat)** · **[Télécharger](https://github.com/RomainLegeais444/eclat/releases/latest)** · **[Issues](https://github.com/RomainLegeais444/eclat/issues)**
+**[Code source](https://github.com/RomainLegeais444/c-clean)** · **[Télécharger](https://github.com/RomainLegeais444/c-clean/releases/latest)** · **[Issues](https://github.com/RomainLegeais444/c-clean/issues)**
 
 <a href="https://github.com/RomainLegeais444/secret-key"><img src="assets/duo-secret-key.gif" width="100%" alt="Secret Key, le coffre : tes clés API derrière Touch ID."></a>
 

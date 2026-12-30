@@ -1,10 +1,18 @@
+<img src="assets/enseigne.gif" width="100%" alt="Salut, moi c'est Romain. Bienvenue dans le labo.">
+
+<h3 align="center">Dix ans de vente sur le terrain. Et puis je suis tombé dans l'IA. 🤯</h3>
+
+🎬 **Je n'ai pas fait semblant.** Je crois que j'ai regardé toutes les vidéos du net sur le sujet.
+
+🤖 **Claude et Codex, c'est mon équipe.** Je pense l'outil, je les dirige, ils construisent.
+
+🌙 **Zéro ligne de code écrite à la main.** Juste des nuits entières à pousser la machine plus loin.
+
+🔥 **Ma barre est très haute.** Rien ne sort du labo avant de l'avoir passée.
+
+<p align="center"><b>Installe-toi, je te raconte ce que j'y ai trouvé. 👇</b></p>
+
 <img src="assets/film-1-ouverture.gif" width="100%" alt="Mon laboratoire, un cerveau de lumière au centre. Narrateur : On nous a donné une machine capable de tout. Et la première chose qu'on lui a confiée, c'est nous.">
-
-Salut, moi c'est Romain. Dix ans de vente sur le terrain, puis je suis tombé dans l'IA, et je n'ai pas fait semblant : je crois que j'ai regardé toutes les vidéos du net sur le sujet.
-
-Aujourd'hui, je dirige Claude et Codex comme une équipe. Je pense l'outil, je place la barre très haut, et rien ne sort du labo avant de l'avoir passée. Zéro ligne de code écrite à la main, des nuits entières à pousser la machine plus loin.
-
-Installe-toi, je te raconte ce que j'y ai trouvé.
 
 <img src="assets/film-2-ville.gif" width="100%" alt="Une foule marche les yeux sur son téléphone. Un petit garçon en ciré jaune demande : Papa ? Tu m'entends ? La lumière tombe, des fils d'or sortent des téléphones. Le garçon dit : Reviens.">
 

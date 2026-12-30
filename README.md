@@ -32,7 +32,7 @@
 
 <p align="center"><b>Un repo te sert ? Laisse-lui une ⭐, les autres le trouveront plus vite. 👇</b></p>
 
-<a href="https://github.com/RomainLegeais444/eclat"><img src="assets/app-c-clean.gif" width="100%" alt="C Clean, le bouclier : nettoie le Mac et contrôle sa sécurité."></a>
+<a href="https://github.com/RomainLegeais444/eclat"><img src="assets/duo-c-clean.gif" width="100%" alt="C Clean, le bouclier : nettoie le Mac et contrôle sa sécurité."></a>
 
 <h3>🛡️ Ton Mac étouffe ? Fais-le respirer.</h3>
 
@@ -50,7 +50,7 @@ git clone https://github.com/RomainLegeais444/eclat.git
 
 **[Code source](https://github.com/RomainLegeais444/eclat)** · **[Télécharger](https://github.com/RomainLegeais444/eclat/releases/latest)** · **[Issues](https://github.com/RomainLegeais444/eclat/issues)**
 
-<a href="https://github.com/RomainLegeais444/secret-key"><img src="assets/app-secret-key.gif" width="100%" alt="Secret Key, le coffre : tes clés API derrière Touch ID."></a>
+<a href="https://github.com/RomainLegeais444/secret-key"><img src="assets/duo-secret-key.gif" width="100%" alt="Secret Key, le coffre : tes clés API derrière Touch ID."></a>
 
 <h3>🔑 Tes clés API méritent mieux qu'un fichier texte.</h3>
 
@@ -68,7 +68,7 @@ git clone https://github.com/RomainLegeais444/secret-key.git
 
 **[Code source](https://github.com/RomainLegeais444/secret-key)** · **[Télécharger](https://github.com/RomainLegeais444/secret-key/releases/latest)** · **[Issues](https://github.com/RomainLegeais444/secret-key/issues)**
 
-<a href="https://github.com/RomainLegeais444/meeting-note"><img src="assets/app-meeting-note.gif" width="100%" alt="Meeting Note, la mémoire : tes réunions, transcrites sur ton Mac."></a>
+<a href="https://github.com/RomainLegeais444/meeting-note"><img src="assets/duo-meeting-note.gif" width="100%" alt="Meeting Note, la mémoire : tes réunions, transcrites sur ton Mac."></a>
 
 <h3>🎙️ Écoute les gens. Elle prend les notes.</h3>
 
@@ -86,7 +86,7 @@ git clone https://github.com/RomainLegeais444/meeting-note.git
 
 **[Code source](https://github.com/RomainLegeais444/meeting-note)** · **[Télécharger](https://github.com/RomainLegeais444/meeting-note/releases/latest)** · **[Issues](https://github.com/RomainLegeais444/meeting-note/issues)**
 
-<a href="https://github.com/RomainLegeais444/screen-pen"><img src="assets/app-screen-pen.gif" width="100%" alt="Screen Pen, la main : dessine et filme par-dessus ton écran."></a>
+<a href="https://github.com/RomainLegeais444/screen-pen"><img src="assets/duo-screen-pen.gif" width="100%" alt="Screen Pen, la main : dessine et filme par-dessus ton écran."></a>
 
 <h3>✏️ Arrête d'expliquer. Montre.</h3>
 
@@ -104,7 +104,7 @@ git clone https://github.com/RomainLegeais444/screen-pen.git
 
 **[Code source](https://github.com/RomainLegeais444/screen-pen)** · **[Télécharger](https://github.com/RomainLegeais444/screen-pen/releases/latest)** · **[Issues](https://github.com/RomainLegeais444/screen-pen/issues)**
 
-<a href="https://github.com/RomainLegeais444/all-converter"><img src="assets/app-all-converter.gif" width="100%" alt="All Converter, la forge : convertit presque tout, hors ligne."></a>
+<a href="https://github.com/RomainLegeais444/all-converter"><img src="assets/duo-all-converter.gif" width="100%" alt="All Converter, la forge : convertit presque tout, hors ligne."></a>
 
 <h3>🔥 Donne-lui un fichier. Elle le reforge.</h3>
 

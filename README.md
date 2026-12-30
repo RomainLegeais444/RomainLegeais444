@@ -1,4 +1,4 @@
-<img src="assets/film-1-ouverture.jpg" width="100%" alt="Mon laboratoire, un cerveau de lumière au centre. Narrateur : On nous a donné une machine capable de tout. Et la première chose qu'on lui a confiée, c'est nous.">
+<img src="assets/film-1-ouverture.gif" width="100%" alt="Mon laboratoire, un cerveau de lumière au centre. Narrateur : On nous a donné une machine capable de tout. Et la première chose qu'on lui a confiée, c'est nous.">
 
 Salut, moi c'est Romain. Dix ans de vente sur le terrain, puis je suis tombé dans l'IA, et je n'ai pas fait semblant : je crois que j'ai regardé toutes les vidéos du net sur le sujet.
 
